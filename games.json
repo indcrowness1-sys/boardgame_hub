@@ -29,6 +29,33 @@
       ],
       "file": "games/blokus.enc.json",
       "cover": "blokus"
+    },
+    {
+      "id": "memory-card",
+      "title": "메모리 카드 뒤집기",
+      "subtitle": "짝 맞추기 기억력 게임 · 4가지 테마",
+      "players": "1~4인",
+      "duration": "약 10분",
+      "badge": "혼자 · 가족 대전",
+      "tags": [
+        "기억력",
+        "가족·두뇌"
+      ],
+      "file": "games/memory-card.enc.json",
+      "cover": "memory"
+    },
+    {
+      "id": "mini-bluemarble",
+      "title": "미니 부루마블",
+      "subtitle": "20칸 세계여행 · 황금열쇠 보드게임",
+      "players": "2~4인",
+      "duration": "약 15분",
+      "badge": "AI 봇 · 로컬 멀티",
+      "tags": [
+        "가족·파티"
+      ],
+      "file": "games/mini-bluemarble.enc.json",
+      "cover": "bluemarble"
     }
   ]
 }
